@@ -1,0 +1,7 @@
+<a href="http://best.readingbooks.host/?book=1483388301"><img height="200" src="https://images-eu.ssl-images-amazon.com/images/I/51UU2GFy%2B9L.jpg" style="display:inline;margin:5px 10px 0px 0px;float:left" width="156"></a><blockquote style="margin:0 0 0 40px;border:none;padding:0px"><b><font size="4">&nbsp;Book details&nbsp;</font></b>
+<p>Author : Peter M. Kettner</p><p>Pages : 288 pages</p><p>Publisher : SAGE Publications, Inc 2016-03-16</p><p>Language : English</p>&nbsp;
+<a href="http://best.readingbooks.host/?book=1483388301"><img height="46" src="http://newbook.space/mediahup.gif" width="200"></a>
+
+
+<blockquote style="margin:0 0 0 40px;border:none;padding:0px"><b><font size="5">Book Synopsis&nbsp;</font></b></blockquote><blockquote style="margin:0 0 0 40px;border:none;padding:0px">The Fifth Edition of the classic Designing and Managing Programs for human services helps readers grasp the meaning and significance of measuring performance and evaluating outcomes. The authors, all leaders in the field, incorporate the principles of effectiveness-based planning as they address the steps of designing, implementing, and evaluating a human services program at the local agency level.</blockquote>
+</blockquote>
