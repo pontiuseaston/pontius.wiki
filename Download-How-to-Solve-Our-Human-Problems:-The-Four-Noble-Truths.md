@@ -1,0 +1,7 @@
+<a href="http://best.readingbooks.host/?book=0978906713"><img height="200" src="https://images-eu.ssl-images-amazon.com/images/I/41h5fY1oyYL.jpg" style="display:inline;margin:5px 10px 0px 0px;float:left" width="156"></a><blockquote style="margin:0 0 0 40px;border:none;padding:0px"><b><font size="4">&nbsp;Book details&nbsp;</font></b>
+<p>Author : Venerable Geshe Kelsang Gyatso</p><p>Pages : 172 pages</p><p>Publisher : Tharpa Publications 2007-02-01</p><p>Language : English</p>&nbsp;
+<a href="http://best.readingbooks.host/?book=0978906713"><img height="46" src="http://newbook.space/mediahup.gif" width="200"></a>
+
+
+<blockquote style="margin:0 0 0 40px;border:none;padding:0px"><b><font size="5">Book Synopsis&nbsp;</font></b></blockquote><blockquote style="margin:0 0 0 40px;border:none;padding:0px">How to Solve Our Human Problems When things go wrong in our life and we encounter difficult situations, we tend to regard the situation itself as our problem, but in reality whatever problems we experience come from the side of the mind. If we responded to difficult situations with positive or peaceful mind they would not be problems for us. Eventually we might even regard them as challenges or opportunities for growth and dev Full description</blockquote>
+</blockquote>
