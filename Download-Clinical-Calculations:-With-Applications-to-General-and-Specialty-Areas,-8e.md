@@ -1,0 +1,7 @@
+<a href="http://best.readingbooks.host/?book=0323390889"><img height="200" src="https://images-eu.ssl-images-amazon.com/images/I/51SrWm8fdYL.jpg" style="display:inline;margin:5px 10px 0px 0px;float:left" width="156"></a><blockquote style="margin:0 0 0 40px;border:none;padding:0px"><b><font size="4">&nbsp;Book details&nbsp;</font></b>
+<p>Author : Joyce LeFever Kee MS  RN</p><p>Pages : 424 pages</p><p>Publisher : Saunders 2016-03-09</p><p>Language : English</p>&nbsp;
+<a href="http://best.readingbooks.host/?book=0323390889"><img height="46" src="http://newbook.space/mediahup.gif" width="200"></a>
+
+
+<blockquote style="margin:0 0 0 40px;border:none;padding:0px"><b><font size="5">Book Synopsis&nbsp;</font></b></blockquote><blockquote style="margin:0 0 0 40px;border:none;padding:0px">Accurate drug calculations start here! Clinical Calculations: With Applications to General and Specialty Areas, 8th Edition covers all four major drug calculation methods - ratio & proportion, formula, fractional equation, and dimensional analysis. It also includes practice problems not only for general care but also for specialty areas such as pediatrics and critical care. A new chapter covers insulin administration, and concise, illustrated information includes the latest medications, drug administration techniques, and devices. Written by a team of experts led by Joyce Kee, Clinical Calculations makes it easy to understand drug calculation and emphasizes patient safety above all else.</blockquote>
+</blockquote>
